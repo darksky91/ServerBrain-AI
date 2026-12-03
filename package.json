@@ -1,0 +1,17 @@
+{
+  "name": "serverbrain-ai",
+  "version": "1.0.0",
+  "description": "An open-source Discord community manager with optional AI, FAQs, suggestions, welcomes, and activity reports.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7"
+  }
+}
